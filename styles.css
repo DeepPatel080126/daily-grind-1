@@ -1,3 +1,13 @@
+
 body {
   background: #f0ebe3;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #5a3e36;
+}
+
+p {
+  font-size: 16px;
 }
